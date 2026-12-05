@@ -18,6 +18,17 @@ the app is closed and reopened. Milestones 1 and 2 were built
 with Java Activities and XML layouts, and the full history is
 available in this repository's commit history.
 
+| Milestone 3 requirement | How Reely meets it |
+|---|---|
+| Persistent local storage | Room (SQLite) database for saved plans |
+| At least 3 Activities sharing data | Five Activities sharing data with Intent extras and the database |
+| At least one sensor | Accelerometer in the Filming Assistant |
+| Optimisation for a mobile environment | See "Mobile optimisation" below |
+| Version control | Git and GitHub, with a `compose-migration` branch and pull requests |
+
+Design documentation:
+`docs/Reely_Milestone3_Design_Documentation.docx`
+
 ## Features
 
 - Five categories: Gym, Food, Gaming, Study, and General
@@ -70,6 +81,8 @@ available in this repository's commit history.
 3. Install any required SDK components if prompted.
 4. Select an emulator or connected Android device.
 5. Run the app module.
+
+The app needs no permissions and no internet connection.
 
 ## Current Limitations
 
@@ -164,7 +177,7 @@ confirmation prompt.
 All screens were converted from Java and XML to Kotlin and
 Jetpack Compose. The migration was done on a separate
 compose-migration branch, one screen at a time, and merged into
-main once every screen worked. The existing features, intents,
+master with pull requests. The existing features, intents,
 extras and sensor logic were kept the same. The five Activities
 still share data using Intent extras.
 
